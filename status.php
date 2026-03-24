@@ -1,5 +1,5 @@
 <?php
-$conn = new mysqli("localhost", "root", "", "community_incident_reporting_system");
+$conn = new mysqli("localhost", "root", "", "community_incident_reporting_system_db");
 
 $result = null;
 

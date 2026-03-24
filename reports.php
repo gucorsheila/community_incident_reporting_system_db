@@ -1,6 +1,6 @@
 <?php
 session_start();
-$conn = new mysqli("localhost", "root", "", "community_incident_reporting_system");
+$conn = new mysqli("localhost", "root", "", "community_incident_reporting_system_db");
 
 if(!isset($_SESSION['admin'])){
     header("Location: login.php");

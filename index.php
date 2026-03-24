@@ -1,5 +1,5 @@
 <?php
-$conn = new mysqli("localhost", "root", "", "community_incident_reporting_systems.db");
+$conn = new mysqli("localhost", "root", "", "community_incident_reporting_systems_db");
 
 if(isset($_POST['submit'])){
     $name = $_POST['name'];
